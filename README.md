@@ -16,7 +16,7 @@
 
 <br/>
 
-<a href="https://github.com/Asistsoftware/Asistanv3_setup/releases/latest/download/AsistanV3Setup.exe">
+<a href="https://github.com/Asistsoftware/Asistanv3_setup/releases/latest/download/AsistanV3-win-Setup.exe">
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20%C3%9Ccretsiz%20%C4%B0ndir%20%E2%80%94%20Windows-6d28d9?style=for-the-badge&logoColor=white" height="52" alt="İndir" />
 </a>
 
@@ -86,7 +86,7 @@ AsistanV3, avukatlık bürolarının UYAP üzerindeki rutin işlemlerini toplu v
 
 **1.** Aşağıdaki butona tıklayarak kurulum dosyasını indirin:
 
-<a href="https://github.com/Asistsoftware/Asistanv3_setup/releases/latest/download/AsistanV3Setup.exe">
+<a href="https://github.com/Asistsoftware/Asistanv3_setup/releases/latest/download/AsistanV3-win-Setup.exe">
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20AsistanV3Setup.exe%20indirin-6d28d9?style=for-the-badge" alt="İndir" />
 </a>
 
